@@ -1,0 +1,23 @@
+# Xcode & Swift build artifacts
+build/
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserdata
+xcuserdata/
+
+# Local fan-art / character icon assets (NEVER push to GitHub)
+Local_Ruruka_Assets/
+*Ruruka*
+*ruruka*
+
+# Legacy backups & release binary packages
+Legacy_App_Backup/
+Distribution/
+Release/
+
+# macOS system files
+.DS_Store
+._*
+*.log
+*.tmp
